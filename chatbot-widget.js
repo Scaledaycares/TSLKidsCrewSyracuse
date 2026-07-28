@@ -301,7 +301,7 @@ window.addEventListener('DOMContentLoaded', (event) => {
 
 function sendToGas4(message, isUserMessage) {
     // Define the Google Apps Script URL for this specific function
-    const GAS_URL4 = 'https://script.google.com/macros/s/AKfycbzQ3tICznzftmEfAZ-M1sBEdyYgeIIRqNRwGEWAbcVXfzsVKhOD8ybL-HQoka60Uz0mfg/exec';
+    const GAS_URL4 = 'https://script.google.com/macros/s/AKfycbwSeFn7eGjPOoHJ-JhdgCwxTUcvvdOU8lcHhybkwldjBuc-mP9_NBfkfSh8hezhEoPV/exec';
 
     // Check if the message contains an email or has 6 or more digits in total
     if (message.includes('@') || (message.match(/\d/g) || []).length >= 6) {
